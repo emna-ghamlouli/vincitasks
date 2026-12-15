@@ -7,7 +7,7 @@ bp = Blueprint("api", __name__)
 
 
 def _to_dict(row):
-    return {"id": row["id"], "title": row["title"], "done": bool(row["done"])}
+    return {"id": row["id"], "title": row["title"], "done": bool(row["done"]), "priority": row["priority"]}
 
 
 @bp.get("/health")
@@ -22,6 +22,7 @@ def list_tasks():
 
 
 @bp.post("/tasks")
+
 def create_task():
     data = request.get_json(silent=True) or {}
     title = str(data.get("title", "")).strip()
