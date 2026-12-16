@@ -19,7 +19,11 @@ Liste de contournement vide: Supprime toute exception : même un administrateur 
 
   <img width="1095" height="647" alt="fbeec26b-2bb3-4482-a9cc-aea1ee2f3247" src="https://github.com/user-attachments/assets/788f01db-1baa-4bff-a924-24ad4ad4eac2" />
 
-- Durée du pipeline avant / après cache : 
+- Durée du pipeline avant / après cache :
+- Sans cache :  31 s 
+- Avec cache, premier passage : 53 s 
+- Avec cache, second passage : 35 s 
+
 - Difficultés rencontrées : 
 
 ## Jour 2 – Build, versionnement et déploiement continu
