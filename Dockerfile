@@ -14,7 +14,7 @@ ARG APP_VERSION=dev
 ENV APP_VERSION=$APP_VERSION
 ENV VINCITASKS_DB=/tmp/vincitasks.db
 RUN useradd --uid 10001 appuser
-
+docker build --build-arg APP_VERSION=0.0.1-local -t vincitasks:local .
 WORKDIR /app
 
 COPY --from=build /install /usr/local
