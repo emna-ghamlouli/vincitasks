@@ -1,4 +1,3 @@
-# Corrigé TP 1C – Pipeline d'intégration continue VinciTasks
 name: CI
 
 on:
