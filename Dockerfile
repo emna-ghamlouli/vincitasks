@@ -13,6 +13,7 @@ ARG APP_VERSION=dev
 
 ENV APP_VERSION=$APP_VERSION
 ENV VINCITASKS_DB=/tmp/vincitasks.db
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 RUN useradd --uid 10001 appuser
 WORKDIR /app
 
