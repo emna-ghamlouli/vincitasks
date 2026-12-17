@@ -1,0 +1,8 @@
+# EXCEPTION FICTIVE : démonstration du format
+# Identifiant   : CVE-2099-0001
+# Justification : aucun correctif disponible ; la fonction vulnérable
+#                 n'est pas utilisée par l'application.
+# Validé par    : <nom du validateur>
+# Créée le      : 2026-12-17
+# Expire le     : 2027-01-16 (30 jours maximum, règle R8)
+CVE-2099-0001 exp:2027-01-16
